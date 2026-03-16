@@ -1,6 +1,5 @@
 public class Tienda {
 
-    // Método que calcula el total de la compra
     public static double calcularTotal(double precio, int cantidad) {
         double total = precio * cantidad;
         return total;
